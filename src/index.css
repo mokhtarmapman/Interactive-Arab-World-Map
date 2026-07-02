@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;900&display=swap');
+
+@theme {
+  --color-art-bg: #FAF8F3;
+  --color-art-text: #2D2D2D;
+  --color-art-coral: #C45B2D;
+  --color-art-map-bg: #F0EDE4;
+  --color-art-map-neighbor: #D9D4C7;
+  --color-art-accent: #F2A852;
+  --color-art-dark: #1A1A1A;
+
+  --font-serif: "Amiri", Georgia, serif;
+  --font-sans: "Cairo", "Tajawal", system-ui, sans-serif;
+  --font-display: "Amiri", "Cairo", serif;
+}
+
+/* Custom animations and styling utilities */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.02); }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s infinite ease-in-out;
+}
+
+

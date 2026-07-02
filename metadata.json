@@ -1,0 +1,6 @@
+{
+  "name": "خريطة الوطن العربي التفاعلية",
+  "description": "لعبة تعليمية تفاعلية مشوقة لمساعدة الطلاب والتلاميذ على التعرف على الدول العربية ومواقعها وعواصمها ومعلومات شيقة عنها على الخريطة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
